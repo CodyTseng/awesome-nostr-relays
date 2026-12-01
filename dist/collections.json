@@ -49,7 +49,8 @@
         "wss://bookmarks.relays.land/",
         "wss://personal.relays.land/",
         "wss://140.f7z.io/",
-        "wss://bucket.coracle.social/"
+        "wss://bucket.coracle.social/",
+        "wss://relay.bulletinboard.online/"
       ]
     },
     {
@@ -168,5 +169,5 @@
       ]
     }
   ],
-  "last_updated": 1785427137
+  "last_updated": 1796088974
 }

@@ -100,6 +100,7 @@
     "wss://relay.44billion.net/.well-known/nip50/is:rising/sort:top/language:pt",
     "wss://relay.44billion.net/.well-known/nip50/sort:top/language:en",
     "wss://relay.44billion.net/.well-known/nip50/sort:top/language:pt",
+    "wss://relay.bulletinboard.online/",
     "wss://relay.damus.io/",
     "wss://relay.damustr.com/",
     "wss://relay.divine.video/",
@@ -119,5 +120,5 @@
     "wss://yabu.me/",
     "wss://zapbox.relays.land/"
   ],
-  "last_updated": 1785427137
+  "last_updated": 1796088974
 }

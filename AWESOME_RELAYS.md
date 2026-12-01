@@ -1,6 +1,6 @@
 # Awesome Nostr Relays
 
-*Last updated: 2026-07-30 15:58:57 UTC*
+*Last updated: 2026-12-01 01:36:14 UTC*
 
 ## Featured
 
@@ -45,6 +45,7 @@ Relays with unique filtering rules and display mechanisms
 - [wss://personal.relays.land/](https://jumble.social/?r=wss://personal.relays.land/)
 - [wss://140.f7z.io/](https://jumble.social/?r=wss://140.f7z.io/)
 - [wss://bucket.coracle.social/](https://jumble.social/?r=wss://bucket.coracle.social/)
+- [wss://relay.bulletinboard.online/](https://jumble.social/?r=wss://relay.bulletinboard.online/)
 
 ## Global Feeds
 
