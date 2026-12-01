@@ -47,6 +47,7 @@ collections:
       - "wss://personal.relays.land/"
       - "wss://140.f7z.io/"
       - "wss://bucket.coracle.social/"
+      - "wss://relay.bulletinboard.online/"
 
   - id: "global"
     name: "Global Feeds"
